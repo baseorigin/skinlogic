@@ -3,7 +3,7 @@
 **Understand skin. Design care.**  
 피부를 이해하고, 루틴을 디자인하다.
 
-![skinlogic — AI project portfolio](assets/cover.png)
+![skinlogic — AI project portfolio](cover.png)
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-5420D5?style=for-the-badge)](https://baseorigin.github.io/skinlogic/) [![Download HTML](https://img.shields.io/badge/Download_HTML-00D6A3?style=for-the-badge)](https://raw.githubusercontent.com/baseorigin/skinlogic/main/index.html)
 
@@ -13,9 +13,20 @@ AI와 함께 일상의 작은 불편함을 해결하기 위해 만든 개인 스
 
 공개용 예시 데이터로 실행한 화면입니다.
 
-| Today | Weekly |
-| --- | --- |
-| <img src="assets/today.png" width="330" alt="오늘의 관리 화면"> | <img src="assets/weekly.png" width="330" alt="주간 관리 화면"> |
+<table>
+  <tr>
+    <th width="50%">Today</th>
+    <th width="50%">Weekly</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="today.png" width="330" alt="오늘의 관리 화면">
+    </td>
+    <td valign="top">
+      <img src="weekly.png" width="330" alt="주간 관리 화면">
+    </td>
+  </tr>
+</table>
 
 ## Features
 
